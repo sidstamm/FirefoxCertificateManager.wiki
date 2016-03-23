@@ -1,5 +1,9 @@
 # Mozilla Certificate Manager
 
+## Setting up the Dev Environment
+
+[Getting Started](Getting Started)
+
 ## Project documents
 
 [Problem Statement](Problem Statement)
