@@ -7,9 +7,17 @@ Updated: 3/21/2016
 * Follow the installation prompts and install the program
 
 ## Installing jpm
-* In the command prompt, run the command
+* In the command prompt, run this command to install jpm globally
 
-        npm install jpm ­­--g
+        npm install jpm ­­--global
+
++ Alternatively in the command prompt, navigate to the addon folder where the package.json is and run this command to install jpm locally
+
+        npm install
+
++ Then run this command to add jpm to your path
+
+        export PATH="$HOME/node_modules/.bin/:$PATH"
 
 * In the command prompt, test your installation by running the command
         
