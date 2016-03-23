@@ -13,24 +13,24 @@ Updated: 3/21/2016
 
     + Alternatively in the command prompt, navigate to the addon folder where the package.json is and run this command to install jpm locally
 
-        npm install
+            npm install
 
     + Then run this command to add jpm to your path
 
-        export PATH="$HOME/node_modules/.bin/:$PATH"
+            export PATH="$HOME/node_modules/.bin/:$PATH"
 
 * In the command prompt, test your installation by running the command
         
         jpm
 
-+ You should see a screen of the available jpm commands
+* You should see a screen of the available jpm commands
 
 ## Setting Preferred Firefox Version
 * In the command prompt, run the command
 
         setx JPM_FIREFOX_BINARY “path/to/your/firefox.exe
 
-+ This is necessary for jpm to run without using the “­b” argument
+    + This is necessary for jpm to run without using the “­b” argument
 
 ## Cloning The Official Repository
 * Download and install Git from https://git­scm.com/
@@ -48,7 +48,7 @@ Updated: 3/21/2016
 
         jpm run
 
-+ The Firefox browser will launch and after a few seconds the extension will appear in the top bar and you may launch it
+    + The Firefox browser will launch and after a few seconds the extension will appear in the top bar and you may launch it
 
 ## Creating An XPI
 * In the command prompt, navigate to the location of the addon’s “package.json” file
