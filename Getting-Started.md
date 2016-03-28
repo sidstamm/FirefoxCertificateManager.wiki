@@ -44,7 +44,7 @@ Updated: 3/21/2016
 
 ## Running Your Addon
 * In the command prompt, navigate to the location of the addon’s “package.json” file
-* Run the command
+* If you set the JPM_FIREFOX_BINARY environment variable run the command
 
         jpm run
 
