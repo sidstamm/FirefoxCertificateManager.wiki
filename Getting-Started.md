@@ -52,7 +52,7 @@ Updated: 3/21/2016
 
         jpm run -b "C:\\path\to\firefox.exe"
 
-    +See the "Setting Preferred Firefox Version" section above for instructions on how to set te JPM_FIREFOX_BINARY variable
+    + See the "Setting Preferred Firefox Version" section above for instructions on how to set te JPM_FIREFOX_BINARY variable
 
 * The Firefox browser will launch and after a few seconds the extension will appear in the top bar and you may launch it
 
