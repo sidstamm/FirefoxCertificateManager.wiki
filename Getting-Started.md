@@ -48,6 +48,10 @@ Updated: 3/21/2016
 
         jpm run
 
+* If you did not set the JPM_FIREFOX_BINARY environment variable then you will need to run the command 
+
+        jpm run -b "C:\\path\to\firefox.exe"
+
     + The Firefox browser will launch and after a few seconds the extension will appear in the top bar and you may launch it
 
 ## Creating An XPI
