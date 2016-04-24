@@ -1,5 +1,5 @@
 # Getting Started For Developers
-Updated: 3/21/2016
+Updated: 4/24/2016
 
 ## Installing Node.js
 * Go to https://nodejs.org/en/
