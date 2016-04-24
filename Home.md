@@ -12,8 +12,6 @@
 
 [User Stories](User Stories)
 
-[Trello](https://trello.com/seniorproject30)
-
 ##### Mocks
 ![Authorities](http://i.imgur.com/27SEXQh.jpg)
 ![Certs](http://i.imgur.com/KUZ9LZ4.jpg)
