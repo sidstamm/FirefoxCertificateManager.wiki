@@ -14,6 +14,8 @@
 
 [Original Mocks](Original Mocks)
 
+[Screenshots](Screenshots)
+
 ## Sprints
 
 [Sprint backlog and sprint features](https://trello.com/b/AdC3gaSg/product-development)
