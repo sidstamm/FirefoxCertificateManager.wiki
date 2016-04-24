@@ -10,7 +10,7 @@
 
 [Project Plan](Project Plan)
 
-[Requirements](Requirements)
+[User Stories](User Stories)
 
 [Trello](https://trello.com/seniorproject30)
 
