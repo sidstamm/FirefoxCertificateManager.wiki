@@ -1,8 +1,8 @@
 # Mozilla Certificate Manager
 
-## Setting up the Dev Environment
+## Development
 
-[Getting Started](Getting Started)
+[Getting Started For Developers](Getting Started For Developers)
 
 ## Project documents
 
