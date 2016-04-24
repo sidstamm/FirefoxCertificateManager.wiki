@@ -6,6 +6,11 @@ Updated: 3/21/2016
 * Download the latest stable release of Node.js
 * Follow the installation prompts and install the program
 
+## Linux Users: Installing NPM
+* NPM does not come standard with Node.js in Linux.
+* Run command - sudo apt-get install NPM - on Ubuntu
+    + Other distrobutions may install using their package manager in a similar manner
+
 ## Installing jpm
 * In the command prompt, run this command to install jpm globally
 
@@ -23,7 +28,7 @@ Updated: 3/21/2016
         
         jpm
 
-* You should see a screen of the available jpm commands
++ You should see a screen of the available jpm commands
 
 ## Setting Preferred Firefox Version
 * In the command prompt, run the command
@@ -31,6 +36,10 @@ Updated: 3/21/2016
         setx JPM_FIREFOX_BINARY “path/to/your/firefox.exe
 
     + This is necessary for jpm to run without using the “­b” argument
+
+## Linux Users: Setting Preferred Firefox Version
+* Navigate to your specific terminal's load file on startup
+* Create a path that links NPM_FIREFOX_BINARY to your Firefox executable
 
 ## Cloning The Official Repository
 * Download and install Git from https://git­scm.com/
@@ -61,6 +70,16 @@ Updated: 3/21/2016
 * Run the command
 
         jpm xpi
+
+## Sideloading XPI In Firefox
+* Navigate to about:config in Firefox
+* Click to continue when prompted with a warning
+* Search for
+
+         xpinstall.signatures.required
+* Set this value to "false"
+* Drag the xpi file on top of the Firefox window to install the XPI
+
 
 ## Submitting The XPI To The Addon Store
 * TODO
